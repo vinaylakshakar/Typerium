@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>$(DEVELOPMENT_LANGUAGE)</string>
+	<key>CFBundleExecutable</key>
+	<string>$(EXECUTABLE_NAME)</string>
+	<key>CFBundleIdentifier</key>
+	<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleName</key>
+	<string>$(PRODUCT_NAME)</string>
+	<key>CFBundlePackageType</key>
+	<string>$(PRODUCT_BUNDLE_PACKAGE_TYPE)</string>
+	<key>CFBundleShortVersionString</key>
+	<string>1.0</string>
+	<key>CFBundleURLTypes</key>
+	<array>
+		<dict>
+			<key>CFBundleTypeRole</key>
+			<string>Editor</string>
+			<key>CFBundleURLSchemes</key>
+			<array>
+				<string>com.googleusercontent.apps.647399214337-nobgcdmvl993ce8faahe7mbtnuh06utj</string>
+			</array>
+		</dict>
+		<dict>
+			<key>CFBundleTypeRole</key>
+			<string>Editor</string>
+			<key>CFBundleURLSchemes</key>
+			<array>
+				<string>fb2850865718365393</string>
+			</array>
+		</dict>
+		<dict>
+			<key>CFBundleTypeRole</key>
+			<string>Editor</string>
+			<key>CFBundleURLSchemes</key>
+			<array>
+				<string>instagram</string>
+			</array>
+		</dict>
+		<dict>
+			<key>CFBundleTypeRole</key>
+			<string>Editor</string>
+			<key>CFBundleURLSchemes</key>
+			<array>
+				<string>fbapi20150629</string>
+			</array>
+		</dict>
+	</array>
+	<key>CFBundleVersion</key>
+	<string>$(CURRENT_PROJECT_VERSION)</string>
+	<key>FacebookAppID</key>
+	<string>2850865718365393</string>
+	<key>FacebookDisplayName</key>
+	<string>Typerium</string>
+	<key>ITSAppUsesNonExemptEncryption</key>
+	<false/>
+	<key>LSApplicationQueriesSchemes</key>
+	<array>
+		<string>fbapi</string>
+		<string>fb-messenger-share-api</string>
+		<string>fbauth2</string>
+		<string>fbshareextension</string>
+	</array>
+	<key>LSRequiresIPhoneOS</key>
+	<true/>
+	<key>NSAppTransportSecurity</key>
+	<dict>
+		<key>NSAllowsArbitraryLoads</key>
+		<true/>
+		<key>NSTemporaryExceptionAllowsInsecureHTTPLoads</key>
+		<true/>
+	</dict>
+	<key>NSCameraUsageDescription</key>
+	<string>Typerium want to access your camera to select Photo to edit, Profile Image etc.</string>
+	<key>NSPhotoLibraryAddUsageDescription</key>
+	<string>Typerium want to access your photo library to save photo</string>
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>Typerium want to access your photo library to select Photo to edit, Profile Image etc.</string>
+	<key>UIAppFonts</key>
+	<array>
+		<string>F37Ginger-Bold.ttf</string>
+		<string>F37Ginger-BoldItalic.ttf</string>
+		<string>F37Ginger-Light.ttf</string>
+		<string>F37Ginger-LightItalic.ttf</string>
+		<string>F37Ginger-Regular.ttf</string>
+		<string>F37Ginger-Thin.ttf</string>
+		<string>F37Ginger-ThinItalic.ttf</string>
+		<string>Amora-Regular.otf</string>
+		<string>Ayllavyu-Regular final.ttf</string>
+		<string>Deadline-Regular.otf</string>
+		<string>Heda-Regular.ttf</string>
+		<string>LibbySans-Regular.otf</string>
+		<string>Kanon-reguler.ttf</string>
+		<string>Kanon-italic.ttf</string>
+		<string>Kanon-Bold.ttf</string>
+		<string>Acelire Rosse.ttf</string>
+		<string>aerodi bold.ttf</string>
+		<string>aerodi italic.ttf</string>
+		<string>aerodi regular.ttf</string>
+		<string>afanan.ttf</string>
+		<string>ahsley.ttf</string>
+		<string>alabama.ttf</string>
+		<string>Analisa TTF.ttf</string>
+		<string>Atela TTF.ttf</string>
+		<string>Bataler.ttf</string>
+		<string>Bellada.ttf</string>
+	</array>
+	<key>UILaunchStoryboardName</key>
+	<string>LaunchScreen</string>
+	<key>UIMainStoryboardFile</key>
+	<string>Walkthrough</string>
+	<key>UIRequiredDeviceCapabilities</key>
+	<array>
+		<string>armv7</string>
+	</array>
+	<key>UIRequiresFullScreen</key>
+	<true/>
+	<key>UIStatusBarStyle</key>
+	<string>UIStatusBarStyleLightContent</string>
+	<key>UISupportedInterfaceOrientations</key>
+	<array>
+		<string>UIInterfaceOrientationPortrait</string>
+	</array>
+	<key>UISupportedInterfaceOrientations~ipad</key>
+	<array>
+		<string>UIInterfaceOrientationPortrait</string>
+		<string>UIInterfaceOrientationPortraitUpsideDown</string>
+		<string>UIInterfaceOrientationLandscapeLeft</string>
+		<string>UIInterfaceOrientationLandscapeRight</string>
+	</array>
+	<key>UIViewControllerBasedStatusBarAppearance</key>
+	<false/>
+</dict>
+</plist>

@@ -1,0 +1,286 @@
+/* 
+  Localizable.strings
+  LookrStylist
+
+  Created by Mohit Goyal on 05/06/18.
+  Copyright © 2018 Mohit Goyal. All rights reserved.
+*/
+
+"ID_LANG" ="en";
+
+"ID_BUTTON_LABEL_NEXT"              =   "Next";
+"ID_BUTTON_LABEL_SKIP"              =   "Skip";
+"ID_BUTTON_LABEL_DONE"              =   "Done";
+"ID_BUTTON_LABEL_BACK"              =   "Back";
+"ID_BUTTON_LABEL_CANCEL"            =   "Cancel";
+"ID_BUTTON_LABEL_CONFIRM"           =   "Confirm";
+"ID_BUTTON_LABEL_REJECT"            =   "Reject";
+"ID_BUTTON_LABEL_SAVE"              =   "Save";
+"ID_LABEL_FROM"                     =   "From";
+"ID_LABEL_TO"                       =   "To";
+"ID_BUTTON_VIEW_ALL"                =   "View All";
+"ID_BUTTON_VIEW_MORE"               =   "View More";
+"ID_BUTTON_EDIT"                    =   "Edit";
+"ID_LABEL_OF"                       =   "of";
+"ID_BUTTON_LABEL_OK"                =   "OK";
+"ID_BUTTON_LABEL_YES_CAEL_CASE"     =   "Yes";
+"ID_BUTTON_LABEL_YES"               =   "YES";
+"ID_BUTTON_LABEL_NO"                =   "NO";
+"ID_CAMERA_TITLE"                   =   "Take a new photo";
+"ID_GALLERY_TITLE"                  =   "Choose from existing";
+"ID_BUTTON_LABEL_CLOSE"             =   "Close";
+"ID_BUTTON_LABEL_BUY"               =   "Buy";
+"ID_LABEL_HOUR_SHORT"               =   "hr";
+"ID_LABEL_MINUTES_SHORT"            =   "mins";
+"ID_ADD_LABEL"                      =   "Add";
+"ID_EXTRA_LABEL"                    =   "Extra";
+"ID_APPROX_LABEL"                   =   "Approx";
+"ID_SEARCH_LABEL"                   =   "Search";
+"ID_UPDATE_LABEL"                   =   "Update";
+"ID_CHOOSE_LABEL"                   =   "Choose";
+"ID_SELECT_LABEL"                   =   "Select";
+"ID_RESELECT_LABEL"                 =   "Reselect";
+"ID_CALL_LABEL"                     =   "Call";
+"ID_OR_LABEL"                       =   "or";
+"ID_APPLY_LABEL"                    =   "Apply";
+"ID_SUBMIT_LABEL"                   =   "Submit";
+"ID_UPGRADE_PRO"                    =   "Upgrade to Pro";
+
+//Camera
+"ID_CHOOSE_PHOTO"           =   "Choose from Library";
+"ID_TAKE_PHOTO"             =   "Take Photo";
+"ID_NO_CAMERA_LABEL"        =   "No Camera";
+"ID_NO_CAMERA_MESSAGE"      =   "Sorry, this device has no camera";
+"DELETE_PHOTO"              =   "Delete Photo";
+
+//Login
+"ID_LOGIN_LABEL"            =   "Log in";
+"ID_IN_LABEL"               =   "in";
+"REMEMBER_ME_LABEL"         =   "Remember me";
+"FORGOT_PASSWORD"           =   "Forgot Password?";
+"CONTINUE_WITH_FACEBOOK"    =   "Log in with Facebook";
+"CONTINUE_WITH_APPLE"       =   "Sign in with Apple";
+"LOGIN_IN"                  =   "Login";
+"CREATE_ACCOUNT"            =   "Create account";
+"EMAIL_OR_USERNAME_LABEL"   =   "Email";
+"EMAIL_OR_USERNAME_FLOATING_LABEL"  =   " EMAIL ";
+"PASSWORD_LABEL"            =   "Password";
+"PASSWORD_FLOATING_LABEL"   =   " PASSWORD ";
+
+"LOGIN_WITH_APPLE"          =   "Sign in with Apple";
+"LOGIN_WITH_GOOGLE"         =   "Log in with Google";
+"INVALID_FB_TOKEN"          =   "Invalid Facbook token, please try again!";
+"VERIFY_EMAIL_ADDRESS"      =   "please verify your email id for login";
+"LOGIN_FAILED"              =   "Login failed. Please try again!";
+"ID_INVALID_PASSWORD"       =   "Invalid Username/Password. Please try again!";
+
+//Forgot password
+"FORGOT_PASSWORD_LABEL"     =   "Forgot password";
+"PASSWORD_LABEL"            =   "password";
+"CHANGE_PASSWORD_LABEL"     =    "Change password";
+"PASSWORD_INSTRUCTION"      =   "Reset your password by entering your email";
+"RESET_PASSWORD"            =   "Reset password";
+"CHECK_FORGOT_PASSWORD_EMAIL"   =   "Please check your email for Forgot Password link.";
+"OLD_PASSWORD"              =   "Old password";
+"NEW_PASSWORD"              =   "New password";
+"CONFIRM_PASSWORD"          =   "Confirm password";
+"OLD_PASSWORD_FLOATING"              =   "OLD PASSWORD";
+"NEW_PASSWORD_FLOATING"              =   "NEW PASSWORD";
+"CONFIRM_PASSWORD_FLOATING"          =   "CONFIRM PASSWORD";
+
+// Confirmation
+"ENTER_CONFIRMATION_LABEL"  =  "Enter confirmation code";
+"CONFIRMATION_LABEL"    =   "confirmation code";
+"INSTRUCTION_LABEL"     =   "Enter the code we sent you via email";
+"CONTINUE"              =   "Continue";
+
+//Reset Password
+"RESET_PASSWORD_LABEL"      =   "Enter new password";
+"PASSWORD_LABEL"            =   "password";
+"PASSWORD_STRENGTH_STRONG"  =   "Password strength: Strong";
+"PASSWORD_STRENGTH_WEAK"    =   "Password strength: Weak";
+"STRONG"                    =   "Strong";
+"WEAK"                      =   "Weak";
+"RE_TYPE_PASSWORD"          =   "Re-type password";
+"RE_TYPE_PASSWORD_FLOATING_LABEL"   =   "  Re-type password  ";
+
+//Register
+"REGISTER"          =   "Register";
+"INSTRUCTION_LABEL" =   "Create new account or register via facebook";
+"TERMS_PRIVACY"     =   "By signing up you are agree to Terms & Conditions and Privacy Policy";
+"TERMS_CONDITION"   =   "Terms & Conditions";
+"PRIVACY_POLICY"    =   "Privacy Policy";
+"USERNAME"          =   "Username (Min 7 char)";
+"EMAIL"             =   "Email";
+"CONTINUE_WITH_Email"   =  "Sign up with Email";
+"NEW_INSTRUCTION_LABEL" =  "Sign up with your e-mail or continue with \nother services.";
+"EMAIL_FLOATING_LABEL"  =   "  Email  ";
+"USERNAME_FLOATING_LABEL"   =   "  Username  ";
+
+//Register Messages
+"ID_REGISTRATION_FAILED"    =   "Registration Failed. Please try again.";
+
+//Upload profile
+"WELCOME_STRIFE.SYN"    =   "Welcome strife.syn";
+"STRIFE_SYN"            =   "strife.syn";
+"PROFILE_INSTRUCTIONS"  =   "We are glad to have you here.\nLet's start with adding your profile picture";
+"SAVE"  =   "Save";
+"SKIP"  =   "Skip";
+"ID_USERNAME_AVL"       =   "Username available";
+"ID_USERNAME_NOT_AVL"   =   "Username not available";
+"ID_PROFILE_UPDATED"    =   "Profile Info Updated.";
+
+//SIGN UP
+"ALREADY_REGISTERED"    =   "Already registered?";
+"GET_STARTED"           =   "Get started";
+"EMAIL_LABEL"           =   "Email or username";
+"PASSWORD"              =   "Password";
+"EMAIL_FLOATING_LABEL"  =   " EMAIL or USERNAME ";
+
+//Home
+"DISCOVER"          =   "Discover";
+"NEW_STOCK_IMAGES"  =   "new stock images";
+"THE_ONLY_LIMIT_IS_YOUR_IMAGINATION"    =   "The only limit is your imagination";
+"LAYOUTS"           =   "Layouts";
+"STOCKS"            =   "Stock Imagery";
+"BACKGROUNDS"       =   "Backgrounds";
+"MY_PHOTOS"         =   "My Photos";
+"INSTAGRAM_POST"    =   "Instagram post";
+"POST"              =   "post";
+"QUOTES" = "Quotes";
+
+//Menu
+"HOME"          =   "Home";
+"PROFILE"       =   "Profile";
+"YOUR_DESIGNS"  =   "Your designs";
+"SETTINGS"      =   "Settings";
+"LOG_OUT"       =   "Log out";
+
+//Setting
+"INVITE_FRIENDS"    =   "Invite friends";
+"TERMS_&_PRIVACY"   =   "Terms & Privacy";
+"SECURITY"          =   "Data Policy";
+"HELP"              =   "Help";
+"ABOUT"             =   "About";
+"DEACTIVATE_ACCOUNT"    =   "Deactivate account";
+
+"ID_ENTER_SUBJECT"      =   "Subject Missing!";
+"ID_ENTER_MESSAGE"      =   "Message Missing!";
+"ID_HELP_INFO_SAVED"    =   "Request submitted successfully.";
+
+//Invite
+"INVITE_VIA_EMAIL"  =   "Invite via email";
+"INVITE_VIA"        =   "Invite via...";
+"INVITE_FRIENDS"    =   "Invite friends";
+"FRIENDS"           =   "friends";
+"FACEBOOK_MESSENGER"    =   "Facebook messenger";
+"FACEBOOK_POST"     =   "Facebook post";
+"INSTAGRAM"         =   "Instagram";
+"TWITTER"           =   "Twitter";
+"PINTEREST"         =   "Pinterest";
+"GMAIL"             =   "Gmail";
+"MAIL"              =   "Mail";
+
+//Change pin
+"ID_PIN_NEEDED_OLD"         =   "Please enter old Password and try again!";
+"ID_PIN_NEEDED_NEW"         =   "Please enter new Password and try again!";
+"ID_PIN_NEEDED_CONFIRM"     =   "Please enter confirm Password and try again!";
+"ID_PIN_NOT_MATCH"          =   "Confirm Password must same as new Password";
+"ID_INVALID_NEW_PIN"        =   "New Password cannot be same as Old Password.";
+"ID_CURRENT_PASSWORD_INCORRECT" =   "Invalid Current Password";
+"ID_PASSWORD_CHANGED_MESSAGE"   =   "Password Updated.";
+
+// New sign up
+"SIGN_UP"   =   "Sign up";
+"UP"        =   "up";
+"SIGIN_UP_INSTURCTION_1"    =   "You dont have email connected to Facebook. Please enter your email.";
+"SIGIN_UP_INSTURCTION_2"    =   "We wont share your email with facebook";
+
+//WalkThrough
+"WALK1"         =   "Discover";
+"WALK_SUB_1"    =   "curated content";
+"WALK2"         =   "Create";
+"WALK_SUB_2"    =   "next level Design";
+"WALK3"         =   "Share";
+"WALK_SUB_3"    =   "with the world";
+"WALK1_DESC"  = "Discover in excess of 100,000 unique\ncurated design assets, with new \nadditions added each week.";
+"WALK2_DESC" = "Unleash your creativity on the world,\nchoose from more than 400 premium\nfonts, and 1,000,000 stock images.";
+"WALK3_DESC" = "Publish your design work instantly to\nall of your social media channels with\njust a single click.";
+
+// Login Message
+"ENTER_EMAIL"       =   "Please enter email address";
+"ENTER_PASSWORD"    =   "Please enter passoword";
+"NOT_VALID_EMAIL"   =   "Please enter valid email address";
+"ENTER_OTP"         =   "Please enter the otp";
+
+//Common Messages
+"ID_SUCCESS_MESSAGE"    =   "Success";
+
+//EDIT
+"INSTAGRAM_STORY"   =   "INSTAGRAM STORY";
+"BACKGROUND"        =   "background";
+"TEXT"              =   "text";
+"SHAPES"            =   "shapes";
+"EFFECTS"           =   "effects";
+"Take_Photo"        =   "Take Photo";
+"Choose_from_Library"   =   "Choose from Library";
+"ID_IMAGE_SAVED"    =   "Image saved in profile.";
+"ID_IMG_SAVED_GAL"  =   "Image saved in Gallery.";
+
+//Generic Errors
+"ID_SERVER_ERROR_MSG"   =   "Some error occured, please try again!";
+
+//Share
+"SAVE_TO_MY_PROFILE"    =   "Save to my profile";
+"DOWNLOAD"              =   "Download";
+"PUBLISH_AS_FACEBOOK_POST"  =   "Publish as Facebook post";
+"SHARE_IN_MESSENGER"    =   "Share in messenger";
+"PUBLISH_ON_INSTAGRAM"  =   "Publish on Instagram";
+"TWEET"                 =   "Tweet";
+"PUBLISH_ON_PINTEREST"  =   "Publish on Pinterest";
+"ID_NO_INSTAGRAM"       =   "Instagram is not installed";
+
+//EDIT Layout
+"START_COLOR" = "start color";
+"END_COLOR"    = "end color";
+"DIRECTION"    = "direction";
+"SHADOW_COLOR" = "shadow color";
+"OPACITY"      = "opacity";
+"BLUR"         = "blur";
+"CHANGE_COLOR" = "change color";
+"BRIGHTNESS"   = "brightness";
+"CONTRAST"     = "contrast";
+"SATURATION"   = "saturation";
+"COLOURISE"    = "colourise";
+
+"EDIT_PLACEHOLDER" = "Type in your text here";
+"CONTACT_US" = "Contact us";
+"US" = "us";
+"SUBJECT" = "Subject";
+"FIRST_NAME" = "First name";
+"LAST_NAME" = "Last name";
+"EDIT_PROFILE" = "EDIT PROFILE";
+"DESCRIPTION" = "Description";
+"MESSAGE" = "Message";
+"INVALID_COLOR_STRING" = "Invalid color string";
+"IMAGE_SAVED_SUCCESSFULLY" = "Image saved successfully";
+"SELECT_LAYOUTS" = "SELECT LAYOUTS";
+"COLORS" = "COLORS";
+"STOCK" = "STOCK";
+"BACKGROUNDS_TITLE" = "BACKGROUNDS";
+"SHARED_SECRETE" = "83f07804056441cb9e7d726cbbcb3a19";
+"ITS_ALL_ABOUT" = "Its all about";
+"THE_BACKGROUNDS" = "the backgrounds";
+"COLORS_AND_STYLES_OF_ALL_KINDS" = "Colors and styles of all kinds";
+"LAYOUT_FOR" = "Layouts for";
+"EVERYTHING_YOU_NEED" = "everything you need";
+"MULTIPLE_PLATFORMS_MULTIPLE_SIZE" = "Multiple platforms, multiple sizes";
+"ENTER_HEX" = "Enter HEX";
+"SEARCH" = "Search...";
+"RESTORE_FAILED" = "Your subscription is not active";
+"NO_IMAGE" = "No Image";
+"SHARING_MESSAGE" = "Hey !!! Check out this amazing application.";
+"SUBSCRIPTION_INFO" = "Payment will be charged to your credit card through your iTunes account at confirmation of purchase.Subscription renews automatically unless cancelled at least 24 hours prior to the end of the subscription period.\nThere is no increase in price when renewing.Subscriptions can be managed and auto-renewal turned off in Account Settings in iTunes after purchase. Once purchased, refunds will not be provided for any unused portion of the term.";
+
+
+

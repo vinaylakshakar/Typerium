@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CLIENT_ID</key>
+	<string>647399214337-nobgcdmvl993ce8faahe7mbtnuh06utj.apps.googleusercontent.com</string>
+	<key>REVERSED_CLIENT_ID</key>
+	<string>com.googleusercontent.apps.647399214337-nobgcdmvl993ce8faahe7mbtnuh06utj</string>
+	<key>API_KEY</key>
+	<string>AIzaSyDvItUcriUyCjYeZntvkghVFFGxNuKdlTk</string>
+	<key>GCM_SENDER_ID</key>
+	<string>647399214337</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>com.application.typerium</string>
+	<key>PROJECT_ID</key>
+	<string>typerium-app</string>
+	<key>STORAGE_BUCKET</key>
+	<string>typerium-app.appspot.com</string>
+	<key>IS_ADS_ENABLED</key>
+	<false></false>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false></false>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true></true>
+	<key>IS_GCM_ENABLED</key>
+	<true></true>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true></true>
+	<key>GOOGLE_APP_ID</key>
+	<string>1:647399214337:ios:0f365fed7781d9b17c5f00</string>
+	<key>DATABASE_URL</key>
+	<string>https://typerium-app.firebaseio.com</string>
+</dict>
+</plist>

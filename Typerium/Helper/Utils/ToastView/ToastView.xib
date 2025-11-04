@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="17156" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_1" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="17125"/>
+        <capability name="Named colors" minToolsVersion="9.0"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="F37Ginger-Regular.ttf">
+            <string>F37Ginger-Regular</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view contentMode="scaleToFill" id="iN0-l3-epB" customClass="ToastView" customModule="Typerium" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="414" height="83"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="IXo-gO-G4K" customClass="TPGradientView" customModule="Typerium" customModuleProvider="target">
+                    <rect key="frame" x="10" y="0.0" width="394" height="83"/>
+                    <subviews>
+                        <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="Cg5-wl-jck">
+                            <rect key="frame" x="1" y="1" width="392" height="81"/>
+                            <subviews>
+                                <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="error" translatesAutoresizingMaskIntoConstraints="NO" id="gE3-op-98H">
+                                    <rect key="frame" x="20" y="30.5" width="20" height="20"/>
+                                    <constraints>
+                                        <constraint firstAttribute="width" constant="20" id="YnI-j7-cte"/>
+                                        <constraint firstAttribute="height" constant="20" id="scq-7o-xz0"/>
+                                    </constraints>
+                                </imageView>
+                                <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="2Pt-Z0-PH0">
+                                    <rect key="frame" x="356" y="29.5" width="30" height="22"/>
+                                    <constraints>
+                                        <constraint firstAttribute="height" constant="22" id="gmO-32-VE8"/>
+                                        <constraint firstAttribute="width" constant="30" id="pQf-yV-feQ"/>
+                                    </constraints>
+                                    <fontDescription key="fontDescription" name="F37Ginger-Regular" family="F37Ginger-Regular" pointSize="13"/>
+                                    <color key="tintColor" white="0.66666666666666663" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                    <state key="normal" image="cross_temp"/>
+                                </button>
+                                <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" translatesAutoresizingMaskIntoConstraints="NO" id="ihi-Yy-E95">
+                                    <rect key="frame" x="50" y="26.5" width="296" height="28"/>
+                                    <subviews>
+                                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="hin-h6-t1a">
+                                            <rect key="frame" x="0.0" y="0.0" width="296" height="14"/>
+                                            <fontDescription key="fontDescription" name="F37Ginger-Regular" family="F37Ginger-Regular" pointSize="12"/>
+                                            <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                            <nil key="highlightedColor"/>
+                                        </label>
+                                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Please try again" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="TX8-Jz-eTU">
+                                            <rect key="frame" x="0.0" y="14" width="296" height="14"/>
+                                            <fontDescription key="fontDescription" name="F37Ginger-Regular" family="F37Ginger-Regular" pointSize="12"/>
+                                            <color key="textColor" white="0.66666666669999997" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                            <nil key="highlightedColor"/>
+                                        </label>
+                                    </subviews>
+                                </stackView>
+                            </subviews>
+                            <color key="backgroundColor" name="blackClr"/>
+                            <constraints>
+                                <constraint firstAttribute="trailing" secondItem="2Pt-Z0-PH0" secondAttribute="trailing" constant="6" id="0wK-s5-lVg"/>
+                                <constraint firstItem="gE3-op-98H" firstAttribute="leading" secondItem="Cg5-wl-jck" secondAttribute="leading" constant="20" id="7zZ-hL-DTI"/>
+                                <constraint firstItem="2Pt-Z0-PH0" firstAttribute="centerY" secondItem="Cg5-wl-jck" secondAttribute="centerY" id="Iay-N1-TBB"/>
+                                <constraint firstItem="gE3-op-98H" firstAttribute="centerY" secondItem="Cg5-wl-jck" secondAttribute="centerY" id="LkI-EI-B0m"/>
+                                <constraint firstItem="2Pt-Z0-PH0" firstAttribute="leading" secondItem="ihi-Yy-E95" secondAttribute="trailing" constant="10" id="WkX-vp-7Ed"/>
+                                <constraint firstItem="ihi-Yy-E95" firstAttribute="centerY" secondItem="Cg5-wl-jck" secondAttribute="centerY" id="aA3-TB-FO7"/>
+                                <constraint firstItem="ihi-Yy-E95" firstAttribute="leading" secondItem="gE3-op-98H" secondAttribute="trailing" constant="10" id="vMN-YF-ZeD"/>
+                            </constraints>
+                            <userDefinedRuntimeAttributes>
+                                <userDefinedRuntimeAttribute type="number" keyPath="cornerRadius">
+                                    <real key="value" value="8"/>
+                                </userDefinedRuntimeAttribute>
+                            </userDefinedRuntimeAttributes>
+                        </view>
+                    </subviews>
+                    <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                    <constraints>
+                        <constraint firstItem="Cg5-wl-jck" firstAttribute="leading" secondItem="IXo-gO-G4K" secondAttribute="leading" constant="1" id="QV3-1Y-kn6"/>
+                        <constraint firstAttribute="trailing" secondItem="Cg5-wl-jck" secondAttribute="trailing" constant="1" id="bTA-st-krE"/>
+                        <constraint firstItem="Cg5-wl-jck" firstAttribute="top" secondItem="IXo-gO-G4K" secondAttribute="top" constant="1" id="kIt-Zo-Cvc"/>
+                        <constraint firstAttribute="bottom" secondItem="Cg5-wl-jck" secondAttribute="bottom" constant="1" id="wln-GO-y6X"/>
+                    </constraints>
+                </view>
+            </subviews>
+            <viewLayoutGuide key="safeArea" id="vUN-kp-3ea"/>
+            <color key="backgroundColor" name="blackClr"/>
+            <constraints>
+                <constraint firstAttribute="bottom" secondItem="IXo-gO-G4K" secondAttribute="bottom" id="YV5-Fj-bjv"/>
+                <constraint firstItem="vUN-kp-3ea" firstAttribute="trailing" secondItem="IXo-gO-G4K" secondAttribute="trailing" constant="10" id="h5f-tv-oQJ"/>
+                <constraint firstItem="IXo-gO-G4K" firstAttribute="top" secondItem="iN0-l3-epB" secondAttribute="top" id="mNv-fI-CCI"/>
+                <constraint firstItem="IXo-gO-G4K" firstAttribute="leading" secondItem="vUN-kp-3ea" secondAttribute="leading" constant="10" id="upd-M9-Oz3"/>
+            </constraints>
+            <freeformSimulatedSizeMetrics key="simulatedDestinationMetrics"/>
+            <connections>
+                <outlet property="crossBtn" destination="2Pt-Z0-PH0" id="Zka-gP-nYq"/>
+                <outlet property="gradientView" destination="IXo-gO-G4K" id="XOt-c7-Bzk"/>
+                <outlet property="lbl1" destination="hin-h6-t1a" id="M15-ld-A3E"/>
+                <outlet property="lbl2" destination="TX8-Jz-eTU" id="ihy-Me-CLy"/>
+                <outlet property="messageImage" destination="gE3-op-98H" id="gYr-wH-buj"/>
+            </connections>
+            <point key="canvasLocation" x="137.68115942028987" y="-147.65625"/>
+        </view>
+    </objects>
+    <resources>
+        <image name="cross_temp" width="13" height="13.5"/>
+        <image name="error" width="18" height="18.5"/>
+        <namedColor name="blackClr">
+            <color red="0.082352941176470587" green="0.090196078431372548" blue="0.11764705882352941" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>

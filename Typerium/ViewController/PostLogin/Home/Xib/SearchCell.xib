@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="17156" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_1" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="17126"/>
+        <capability name="Named colors" minToolsVersion="9.0"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="F37Ginger-Regular.ttf">
+            <string>F37Ginger-Regular</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <tableViewCell contentMode="scaleToFill" selectionStyle="default" indentationWidth="10" rowHeight="94" id="KGk-i7-Jjw" customClass="SearchCell" customModule="Typerium" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="320" height="70"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+            <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="KGk-i7-Jjw" id="H2p-sc-9uM">
+                <rect key="frame" x="0.0" y="0.0" width="320" height="70"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="2KY-hG-5kl" customClass="TPGradientView" customModule="Typerium" customModuleProvider="target">
+                        <rect key="frame" x="20" y="10" width="280" height="50"/>
+                        <subviews>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="0Ep-iG-vUm">
+                                <rect key="frame" x="2" y="2" width="276" height="46"/>
+                                <subviews>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="sjP-4H-a3z">
+                                        <rect key="frame" x="12" y="12" width="20" height="22"/>
+                                        <constraints>
+                                            <constraint firstAttribute="width" constant="20" id="c8b-47-zUd"/>
+                                        </constraints>
+                                        <state key="normal" image="search"/>
+                                    </button>
+                                    <textField opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="center" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="1s8-EV-P9u">
+                                        <rect key="frame" x="42" y="6" width="224" height="34"/>
+                                        <color key="textColor" name="BlueBackClr"/>
+                                        <fontDescription key="fontDescription" name="F37Ginger-Regular" family="F37Ginger-Regular" pointSize="14"/>
+                                        <textInputTraits key="textInputTraits" autocorrectionType="no"/>
+                                    </textField>
+                                </subviews>
+                                <color key="backgroundColor" name="textFieldBackClr"/>
+                                <constraints>
+                                    <constraint firstItem="1s8-EV-P9u" firstAttribute="top" secondItem="0Ep-iG-vUm" secondAttribute="top" constant="6" id="9zO-fv-vJP"/>
+                                    <constraint firstItem="sjP-4H-a3z" firstAttribute="centerY" secondItem="0Ep-iG-vUm" secondAttribute="centerY" id="FDC-Hd-UH0"/>
+                                    <constraint firstItem="sjP-4H-a3z" firstAttribute="leading" secondItem="0Ep-iG-vUm" secondAttribute="leading" constant="12" id="HiO-29-k0J"/>
+                                    <constraint firstAttribute="trailing" secondItem="1s8-EV-P9u" secondAttribute="trailing" constant="10" id="JII-c8-bds"/>
+                                    <constraint firstAttribute="bottom" secondItem="1s8-EV-P9u" secondAttribute="bottom" constant="6" id="voT-tR-MZy"/>
+                                    <constraint firstItem="1s8-EV-P9u" firstAttribute="leading" secondItem="sjP-4H-a3z" secondAttribute="trailing" constant="10" id="wem-Ki-Wlm"/>
+                                </constraints>
+                                <userDefinedRuntimeAttributes>
+                                    <userDefinedRuntimeAttribute type="number" keyPath="cornerRadius">
+                                        <real key="value" value="8"/>
+                                    </userDefinedRuntimeAttribute>
+                                </userDefinedRuntimeAttributes>
+                            </view>
+                        </subviews>
+                        <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <constraints>
+                            <constraint firstAttribute="bottom" secondItem="0Ep-iG-vUm" secondAttribute="bottom" constant="2" id="6vq-Ja-5dT"/>
+                            <constraint firstItem="0Ep-iG-vUm" firstAttribute="top" secondItem="2KY-hG-5kl" secondAttribute="top" constant="2" id="8AS-3R-Cbn"/>
+                            <constraint firstAttribute="trailing" secondItem="0Ep-iG-vUm" secondAttribute="trailing" constant="2" id="L2q-oo-KV8"/>
+                            <constraint firstItem="0Ep-iG-vUm" firstAttribute="leading" secondItem="2KY-hG-5kl" secondAttribute="leading" constant="2" id="g6w-Xh-K2Q"/>
+                            <constraint firstAttribute="height" constant="50" id="vAo-4E-4PN"/>
+                        </constraints>
+                    </view>
+                </subviews>
+                <color key="backgroundColor" name="textFieldBackClr"/>
+                <constraints>
+                    <constraint firstItem="2KY-hG-5kl" firstAttribute="centerY" secondItem="H2p-sc-9uM" secondAttribute="centerY" id="Cxy-mx-imp"/>
+                    <constraint firstItem="2KY-hG-5kl" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" constant="20" id="f9x-8Q-d73"/>
+                    <constraint firstAttribute="trailing" secondItem="2KY-hG-5kl" secondAttribute="trailing" constant="20" id="owt-Dm-wg1"/>
+                </constraints>
+            </tableViewCellContentView>
+            <viewLayoutGuide key="safeArea" id="njF-e1-oar"/>
+            <connections>
+                <outlet property="gradientView" destination="2KY-hG-5kl" id="m9W-Vl-5Wd"/>
+                <outlet property="searchTextField" destination="1s8-EV-P9u" id="F7d-bf-h4F"/>
+            </connections>
+            <point key="canvasLocation" x="137.68115942028987" y="114.50892857142857"/>
+        </tableViewCell>
+    </objects>
+    <resources>
+        <image name="search" width="16" height="16"/>
+        <namedColor name="BlueBackClr">
+            <color red="0.17254901960784313" green="0.99607843137254903" blue="0.98039215686274506" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <namedColor name="textFieldBackClr">
+            <color red="0.17254901960784313" green="0.1803921568627451" blue="0.20392156862745098" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+    </resources>
+</document>

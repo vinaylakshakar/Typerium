@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="17506" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_1" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="17505"/>
+        <capability name="Named colors" minToolsVersion="9.0"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <collectionViewCell opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" id="gTV-IL-0wX" customClass="EffectCell" customModule="Typerium" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="115" height="119"/>
+            <autoresizingMask key="autoresizingMask"/>
+            <view key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center">
+                <rect key="frame" x="0.0" y="0.0" width="115" height="119"/>
+                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                <subviews>
+                    <view clipsSubviews="YES" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="vBq-NA-IKz">
+                        <rect key="frame" x="0.0" y="0.0" width="115" height="119"/>
+                        <subviews>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="effect" translatesAutoresizingMaskIntoConstraints="NO" id="zGe-SW-eCt">
+                                <rect key="frame" x="0.0" y="0.0" width="115" height="119"/>
+                                <userDefinedRuntimeAttributes>
+                                    <userDefinedRuntimeAttribute type="number" keyPath="cornerRadius">
+                                        <real key="value" value="4"/>
+                                    </userDefinedRuntimeAttribute>
+                                </userDefinedRuntimeAttributes>
+                            </imageView>
+                            <view hidden="YES" clipsSubviews="YES" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="ENr-pc-e59">
+                                <rect key="frame" x="10" y="9" width="39" height="18"/>
+                                <subviews>
+                                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="proBg" translatesAutoresizingMaskIntoConstraints="NO" id="6jF-SG-nRa">
+                                        <rect key="frame" x="0.0" y="0.0" width="39" height="18"/>
+                                        <userDefinedRuntimeAttributes>
+                                            <userDefinedRuntimeAttribute type="number" keyPath="cornerRadius">
+                                                <real key="value" value="3"/>
+                                            </userDefinedRuntimeAttribute>
+                                        </userDefinedRuntimeAttributes>
+                                    </imageView>
+                                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="pro" translatesAutoresizingMaskIntoConstraints="NO" id="NWj-Cv-0xd">
+                                        <rect key="frame" x="8" y="4.5" width="23" height="9"/>
+                                    </imageView>
+                                </subviews>
+                                <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                <constraints>
+                                    <constraint firstItem="6jF-SG-nRa" firstAttribute="top" secondItem="ENr-pc-e59" secondAttribute="top" id="2xY-qD-nOH"/>
+                                    <constraint firstAttribute="trailing" secondItem="6jF-SG-nRa" secondAttribute="trailing" id="4jG-0n-tvs"/>
+                                    <constraint firstAttribute="bottom" secondItem="6jF-SG-nRa" secondAttribute="bottom" id="88s-b5-GQx"/>
+                                    <constraint firstItem="NWj-Cv-0xd" firstAttribute="centerX" secondItem="ENr-pc-e59" secondAttribute="centerX" id="BzK-Xy-afq"/>
+                                    <constraint firstItem="6jF-SG-nRa" firstAttribute="leading" secondItem="ENr-pc-e59" secondAttribute="leading" id="ChA-jm-YHl"/>
+                                    <constraint firstItem="NWj-Cv-0xd" firstAttribute="centerY" secondItem="ENr-pc-e59" secondAttribute="centerY" id="qNk-IR-pBV"/>
+                                </constraints>
+                                <userDefinedRuntimeAttributes>
+                                    <userDefinedRuntimeAttribute type="number" keyPath="cornerRadius">
+                                        <real key="value" value="3"/>
+                                    </userDefinedRuntimeAttribute>
+                                </userDefinedRuntimeAttributes>
+                            </view>
+                        </subviews>
+                        <color key="backgroundColor" name="textFieldBackClr"/>
+                        <constraints>
+                            <constraint firstItem="zGe-SW-eCt" firstAttribute="top" secondItem="vBq-NA-IKz" secondAttribute="top" id="FDQ-Ww-gPH"/>
+                            <constraint firstItem="ENr-pc-e59" firstAttribute="leading" secondItem="vBq-NA-IKz" secondAttribute="leading" constant="10" id="bt8-IH-3vd"/>
+                            <constraint firstAttribute="trailing" secondItem="zGe-SW-eCt" secondAttribute="trailing" id="et1-iB-Cwc"/>
+                            <constraint firstItem="ENr-pc-e59" firstAttribute="top" secondItem="vBq-NA-IKz" secondAttribute="top" constant="9" id="mOU-E3-uiE"/>
+                            <constraint firstItem="zGe-SW-eCt" firstAttribute="leading" secondItem="vBq-NA-IKz" secondAttribute="leading" id="n4t-Hw-aeK"/>
+                            <constraint firstAttribute="bottom" secondItem="zGe-SW-eCt" secondAttribute="bottom" id="uev-Lv-L2f"/>
+                        </constraints>
+                        <userDefinedRuntimeAttributes>
+                            <userDefinedRuntimeAttribute type="number" keyPath="cornerRadius">
+                                <real key="value" value="4"/>
+                            </userDefinedRuntimeAttribute>
+                        </userDefinedRuntimeAttributes>
+                    </view>
+                </subviews>
+            </view>
+            <viewLayoutGuide key="safeArea" id="ZTg-uK-7eu"/>
+            <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+            <constraints>
+                <constraint firstItem="vBq-NA-IKz" firstAttribute="leading" secondItem="gTV-IL-0wX" secondAttribute="leading" id="ANN-rm-WBx"/>
+                <constraint firstAttribute="trailing" secondItem="vBq-NA-IKz" secondAttribute="trailing" id="aPo-a1-keJ"/>
+                <constraint firstItem="vBq-NA-IKz" firstAttribute="top" secondItem="gTV-IL-0wX" secondAttribute="top" id="bwb-9l-sD0"/>
+                <constraint firstAttribute="bottom" secondItem="vBq-NA-IKz" secondAttribute="bottom" id="oS5-SS-Ave"/>
+            </constraints>
+            <size key="customSize" width="115" height="119"/>
+            <connections>
+                <outlet property="effectImage" destination="zGe-SW-eCt" id="oXg-n5-02e"/>
+                <outlet property="proView" destination="ENr-pc-e59" id="lCX-9B-QxW"/>
+            </connections>
+            <point key="canvasLocation" x="184.78260869565219" y="147.65625"/>
+        </collectionViewCell>
+    </objects>
+    <resources>
+        <image name="effect" width="152" height="152"/>
+        <image name="pro" width="22.5" height="9"/>
+        <image name="proBg" width="39" height="18"/>
+        <namedColor name="textFieldBackClr">
+            <color red="0.17254901960784313" green="0.1803921568627451" blue="0.20392156862745098" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>

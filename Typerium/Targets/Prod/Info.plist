@@ -1,0 +1,414 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>$(DEVELOPMENT_LANGUAGE)</string>
+	<key>CFBundleExecutable</key>
+	<string>$(EXECUTABLE_NAME)</string>
+	<key>CFBundleIdentifier</key>
+	<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleName</key>
+	<string>$(PRODUCT_NAME)</string>
+	<key>CFBundlePackageType</key>
+	<string>$(PRODUCT_BUNDLE_PACKAGE_TYPE)</string>
+	<key>CFBundleShortVersionString</key>
+	<string>$(MARKETING_VERSION)</string>
+	<key>CFBundleURLTypes</key>
+	<array>
+		<dict>
+			<key>CFBundleTypeRole</key>
+			<string>Editor</string>
+			<key>CFBundleURLSchemes</key>
+			<array>
+				<string>com.googleusercontent.apps.647399214337-nobgcdmvl993ce8faahe7mbtnuh06utj</string>
+			</array>
+		</dict>
+		<dict>
+			<key>CFBundleTypeRole</key>
+			<string>Editor</string>
+			<key>CFBundleURLSchemes</key>
+			<array>
+				<string>fb2850865718365393</string>
+			</array>
+		</dict>
+		<dict>
+			<key>CFBundleTypeRole</key>
+			<string>Editor</string>
+			<key>CFBundleURLSchemes</key>
+			<array>
+				<string>instagram</string>
+			</array>
+		</dict>
+		<dict>
+			<key>CFBundleTypeRole</key>
+			<string>Editor</string>
+			<key>CFBundleURLSchemes</key>
+			<array>
+				<string>fbapi20150629</string>
+			</array>
+		</dict>
+	</array>
+	<key>CFBundleVersion</key>
+	<string>$(CURRENT_PROJECT_VERSION)</string>
+	<key>FacebookAppID</key>
+	<string>2850865718365393</string>
+	<key>FacebookDisplayName</key>
+	<string>Typerium</string>
+	<key>ITSAppUsesNonExemptEncryption</key>
+	<false/>
+	<key>LSApplicationQueriesSchemes</key>
+	<array>
+		<string>fbapi</string>
+		<string>fb-messenger-share-api</string>
+		<string>fbauth2</string>
+		<string>fbshareextension</string>
+	</array>
+	<key>LSRequiresIPhoneOS</key>
+	<true/>
+	<key>NSAppTransportSecurity</key>
+	<dict>
+		<key>NSAllowsArbitraryLoads</key>
+		<true/>
+		<key>NSTemporaryExceptionAllowsInsecureHTTPLoads</key>
+		<true/>
+	</dict>
+	<key>NSCameraUsageDescription</key>
+	<string>Typerium want to access your camera to select Photo to edit, Profile Image etc.</string>
+	<key>NSPhotoLibraryAddUsageDescription</key>
+	<string>Typerium want to access your photo library to save photo</string>
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>Typerium want to access your photo library to select Photo to edit, Profile Image etc.</string>
+	<key>UIAppFonts</key>
+	<array>
+		<string>F37Ginger-Bold.ttf</string>
+		<string>F37Ginger-BoldItalic.ttf</string>
+		<string>F37Ginger-Light.ttf</string>
+		<string>F37Ginger-LightItalic.ttf</string>
+		<string>F37Ginger-Regular.ttf</string>
+		<string>F37Ginger-Thin.ttf</string>
+		<string>F37Ginger-ThinItalic.ttf</string>
+		<string>Amora-Regular.otf</string>
+		<string>Ayllavyu-Regular final.ttf</string>
+		<string>Deadline-Regular.otf</string>
+		<string>Heda-Regular.ttf</string>
+		<string>LibbySans-Regular.otf</string>
+		<string>Kanon-reguler.ttf</string>
+		<string>Kanon-italic.ttf</string>
+		<string>Kanon-Bold.ttf</string>
+		<string>Acelire Rosse.ttf</string>
+		<string>aerodi bold.ttf</string>
+		<string>aerodi italic.ttf</string>
+		<string>aerodi regular.ttf</string>
+		<string>afanan.ttf</string>
+		<string>ahsley.ttf</string>
+		<string>alabama.ttf</string>
+		<string>Analisa TTF.ttf</string>
+		<string>Atela TTF.ttf</string>
+		<string>Bataler.ttf</string>
+		<string>Bellada.ttf</string>
+		<string>BREAK BEACH.ttf</string>
+		<string>Britney Signature.ttf</string>
+		<string>cantilena.ttf</string>
+		<string>Darcey Oliver.ttf</string>
+		<string>Dekade Font.ttf</string>
+		<string>afanan.ttf</string>
+		<string>Kilton Font.ttf</string>
+		<string>TTF.ttf</string>
+		<string>Munich Sans Black.ttf</string>
+		<string>Munich Sans Bold.ttf</string>
+		<string>Munich Sans Regular.ttf</string>
+		<string>Real Bleak TTF.ttf</string>
+		<string>SREGALE TTF.ttf</string>
+		<string>The Monokill Clean TTF.ttf</string>
+		<string>BaqRounded.otf</string>
+		<string>BaqRoundedOutline.otf</string>
+		<string>Electro.ttf</string>
+		<string>Headlined.ttf</string>
+		<string>Letro.ttf</string>
+		<string>Miyagi.otf</string>
+		<string>Monolite.otf</string>
+		<string>Nanami-Book.otf</string>
+		<string>Nanami-Bold.otf</string>
+		<string>Nanami-Extended-Book.ttf</string>
+		<string>Nanami HM Solid Book.otf</string>
+		<string>Nanami-HM-Bold.otf</string>
+		<string>Nanami-RD-Layered-CL.otf</string>
+		<string>Nanami-Rounded-Bold.otf</string>
+		<string>Nanami-Rounded-Book.otf</string>
+		<string>NanamiInline.otf</string>
+		<string>Odyssea.ttf</string>
+		<string>Patisserie.ttf</string>
+		<string>Rika.otf</string>
+		<string>Shine-Pro-Bold.otf</string>
+		<string>Shine-Pro-Regular.otf</string>
+		<string>Sobek.ttf</string>
+		<string>Squoosh-Gothic-Regular.otf</string>
+		<string>York-Handwriting.ttf</string>
+		<string>Bandira-Script.ttf</string>
+		<string>Birdspring Signature.ttf</string>
+		<string>Bromrose Sands.ttf</string>
+		<string>Hazelcloud Regular.ttf</string>
+		<string>Kaluna Script.ttf</string>
+		<string>Payland Regular.ttf</string>
+		<string>Reliva Regular.ttf</string>
+		<string>Romain Solid.ttf</string>
+		<string>Superbia Typeface.ttf</string>
+		<string>Greyhound Sans Regular.ttf</string>
+		<string>Greyhound Regular.ttf</string>
+		<string>Clean TTF.ttf</string>
+		<string>Batisde Script.ttf</string>
+		<string>Batisde Serif.ttf</string>
+		<string>TTF Clean.ttf</string>
+		<string>The Bredan Script.ttf</string>
+		<string>Cremona Regular TTF.ttf</string>
+		<string>Cremona Bold TTF.ttf</string>
+		<string>Anamortee TTF.ttf</string>
+		<string>TTF.ttf</string>
+		<string>TTF File.ttf</string>
+		<string>Clean TTF.ttf</string>
+		<string>Gunberg TTF.ttf</string>
+		<string>TTF.ttf</string>
+		<string>Ttf.ttf</string>
+		<string>Hesland Regular TTF.ttf</string>
+		<string>Nathan TTF.ttf</string>
+		<string>TTF Regular.ttf</string>
+		<string>Romate Hood TTF.ttf</string>
+		<string>Handler Rough.ttf</string>
+		<string>Alamanda.ttf</string>
+		<string>ArtfulBeauty.ttf</string>
+		<string>ArtistBrushScript.ttf</string>
+		<string>Benedict.ttf</string>
+		<string>City Lights.ttf</string>
+		<string>DESIGNER.ttf</string>
+		<string>DoctorArmstrong.ttf</string>
+		<string>Dreamers.ttf</string>
+		<string>DreamyScript.ttf</string>
+		<string>featherly bold.ttf</string>
+		<string>featherly.ttf</string>
+		<string>featherly handlettered.ttf</string>
+		<string>featherly tall.ttf</string>
+		<string>FernandoinLove.ttf</string>
+		<string>finesse.ttf</string>
+		<string>Flowergirls.ttf</string>
+		<string>FUNKYJUNKY.ttf</string>
+		<string>GladysLove.ttf</string>
+		<string>Happy Girl.ttf</string>
+		<string>Heavenfield Mono.ttf</string>
+		<string>HideAwayHeavy.ttf</string>
+		<string>HumbleHearts.ttf</string>
+		<string>iHeartit.ttf</string>
+		<string>Joanne Marie Calligraphic.ttf</string>
+		<string>Joanne Marie.ttf</string>
+		<string>JoanneMarie Script.ttf</string>
+		<string>Joella.ttf</string>
+		<string>Just Write Solid.ttf</string>
+		<string>LuckyDipAlright.ttf</string>
+		<string>LuckyDipAnnabelle.ttf</string>
+		<string>LuckyDipCaitlin.ttf</string>
+		<string>LuckyDipDebbie.ttf</string>
+		<string>LuckyDipDramatic.ttf</string>
+		<string>LuckyDipFamed.ttf</string>
+		<string>LuckyDipFelicity.ttf</string>
+		<string>LuckyDipFernando.ttf</string>
+		<string>LuckyDip.ttf</string>
+		<string>Lucky Dip Gladys.ttf</string>
+		<string>LuckyDipInspirations.ttf</string>
+		<string>LuckyDipJacob.ttf</string>
+		<string>LuckyDipJennifer.ttf</string>
+		<string>LuckyDipJoseph.ttf</string>
+		<string>Lucky Dip Ribbon.ttf</string>
+		<string>LuckyDipTristan.ttf</string>
+		<string>Magical.ttf</string>
+		<string>Marvellous Regular.ttf</string>
+		<string>Marvellous Bold.ttf</string>
+		<string>Marvellous serif Regular.ttf</string>
+		<string>Marvellous serif Bold.ttf</string>
+		<string>Mistress Benedict.ttf</string>
+		<string>Paddy.ttf</string>
+		<string>PalaminoBeach.ttf</string>
+		<string>RadicalOutcast.ttf</string>
+		<string>Rebel.ttf</string>
+		<string>Assemblage-Dingbats.otf</string>
+		<string>Aestetico-Bold.otf</string>
+		<string>Aestetico-ExtraLight.otf</string>
+		<string>Aestetico-Regular.otf</string>
+		<string>Aguila-Bold.otf</string>
+		<string>Aguila-Heavy.otf</string>
+		<string>Aguila-Light.otf</string>
+		<string>Aguila-Medium.otf</string>
+		<string>Analisa OTF.otf</string>
+		<string>AndesItalic-Bold.otf</string>
+		<string>AndesItalic-Light.otf</string>
+		<string>AndesItalic-Medium.otf</string>
+		<string>AndesNeue-Bold.ttf</string>
+		<string>AndesNeue-Boldit.otf</string>
+		<string>AndesNeue-Book.otf</string>
+		<string>AndesNeue-Bookit.otf</string>
+		<string>Arquitecta-Black.otf</string>
+		<string>Arquitecta-Bold.otf</string>
+		<string>Arquitecta-Light.otf</string>
+		<string>Arquitecta-Medium.otf</string>
+		<string>ArtistBrushScript.otf</string>
+		<string>Assemblage-Black.otf</string>
+		<string>AtenasStencil-Light.otf</string>
+		<string>AtenasStencil-Ultra.otf</string>
+		<string>Atlan-ExtraLight.otf</string>
+		<string>Aurelig Clean.otf</string>
+		<string>AustrProSwash.otf</string>
+		<string>Bach-Floral.otf</string>
+		<string>Bach-Regular.otf</string>
+		<string>Bach-Script.otf</string>
+		<string>BasicSans-Bold.otf</string>
+		<string>BasicSans-Regular.otf</string>
+		<string>Biennale-Black.otf</string>
+		<string>Biennale-Regular.otf</string>
+		<string>Biennale-Thin.otf</string>
+		<string>Blackberry-One.otf</string>
+		<string>Blackberry-Six.otf</string>
+		<string>Blanc-Black.otf</string>
+		<string>Bock-Regular.otf</string>
+		<string>Boho Script.otf</string>
+		<string>Boston-Bold.otf</string>
+		<string>Boston-Regular.otf</string>
+		<string>Boston-SemiBold.otf</string>
+		<string>Bowie-Bold.otf</string>
+		<string>Branding-Bold.otf</string>
+		<string>Branding-Light.otf</string>
+		<string>Branding-Medium.otf</string>
+		<string>BrandingSF-CompressedBlack.otf</string>
+		<string>Bredan Condensed.otf</string>
+		<string>Breton-BlackIt.otf</string>
+		<string>Cagliari-ExtraBold.otf</string>
+		<string>Cagliari-Regular.otf</string>
+		<string>Cagliari-Thin.otf</string>
+		<string>CatrinaHandmade-SemiBold.otf</string>
+		<string>ClasicaSans-Light.otf</string>
+		<string>ClasicaSans-Thin.otf</string>
+		<string>Comalle.otf</string>
+		<string>Courtney.otf</string>
+		<string>Couturier-Bold.otf</string>
+		<string>CouturierPoster-Black.otf</string>
+		<string>CouturierPoster-Light.otf</string>
+		<string>CouturierPoster-Regular.otf</string>
+		<string>CouturierPoster-Thin.otf</string>
+		<string>D.I.Y. Time-Hand.otf</string>
+		<string>D.I.Y. Time-Slab.otf</string>
+		<string>Darwin-Bold.otf</string>
+		<string>DarwinProRd-Black.otf</string>
+		<string>DarwinProRd-BlackIt.otf</string>
+		<string>DarwinProRd-Bold.otf</string>
+		<string>DarwinProRd-Light.otf</string>
+		<string>DarwinProRd-Regular.otf</string>
+		<string>DarwinProRd-SemiBold.otf</string>
+		<string>Dimensions_500I.otf</string>
+		<string>DSert-Black.otf</string>
+		<string>dulce.otf</string>
+		<string>EmySlab-BoldIt.otf</string>
+		<string>EstandarRd-Bold.otf</string>
+		<string>EstandarRd-Regular.otf</string>
+		<string>Facundo-Black.otf</string>
+		<string>Facundo-ExtraLight.otf</string>
+		<string>Facundo-Light.otf</string>
+		<string>Facundo-Regular.otf</string>
+		<string>Facundo-SemiBold.otf</string>
+		<string>Facundo-Thin.otf</string>
+		<string>Fibra-BoldIt.otf</string>
+		<string>Fibra-LightIt.otf</string>
+		<string>Fibra-RegularIt.otf</string>
+		<string>Fibra-SemiBoldIt.otf</string>
+		<string>Fondue-Heavy.otf</string>
+		<string>FUNKYJUNKY.otf</string>
+		<string>Gabriela-Bold.otf</string>
+		<string>Gabriela-Regular.otf</string>
+		<string>GabrielaStencil-Black.otf</string>
+		<string>GabrielaStencil-Light.otf</string>
+		<string>GabrielaStencil-Regular.otf</string>
+		<string>Galeria-Bold.otf</string>
+		<string>Garden Essential.otf</string>
+		<string>Garden Essential Italic.otf</string>
+		<string>Glassure.otf</string>
+		<string>GoGipsy Regular.otf</string>
+		<string>Goldplay-Bold.otf</string>
+		<string>Goldplay-Medium.otf</string>
+		<string>Goldplay-Regular.otf</string>
+		<string>GrotaRounded-Black.otf</string>
+		<string>GuadalupePro-Regular.otf</string>
+		<string>Handler Rough.otf</string>
+		<string>Hawking-Bold.otf</string>
+		<string>HernandezNiu-HeavyItalic.otf</string>
+		<string>HogarSlab-ScriptRegular.otf</string>
+		<string>Isidora-SemiBold.otf</string>
+		<string>Isidora-Regular.otf</string>
+		<string>Isidora-Black.otf</string>
+		<string>Isidora-BlackIt.otf</string>
+		<string>Isidora-Thin.otf</string>
+		<string>IsidoraSoft-Medium.otf</string>
+		<string>IsidoraSoft-Light.otf</string>
+		<string>IsidoraSoft-Bold.otf</string>
+		<string>Jazmin-Medium.otf</string>
+		<string>Jazmin-Light.otf</string>
+		<string>Jazmin-Bold.otf</string>
+		<string>Juana-RegularIt.otf</string>
+		<string>Juana-LightIt.otf</string>
+		<string>Juana-ExtraLightIt.otf</string>
+		<string>JulietaPro-Regular.otf</string>
+		<string>Just Write Solid.otf</string>
+		<string>LibbyHandlettering.otf</string>
+		<string>LosLanaPro.otf</string>
+		<string>LosnichesItalic.otf</string>
+		<string>Lumiere-One.otf</string>
+		<string>Lumiere-Twelve.otf</string>
+		<string>Macarons-Bold.otf</string>
+		<string>MacaronsSketch.otf</string>
+		<string>MagazineGrotesque-SemiBold.otf</string>
+		<string>MajoraPro-BlackIt.otf</string>
+		<string>MajoraProStencil-ExtraLight.otf</string>
+		<string>MarketAlt-Bold.otf</string>
+		<string>Mija-Bold.otf</string>
+		<string>MixtaPro-HeavyIt.otf</string>
+		<string>Mohr-Black.otf</string>
+		<string>Monckeberg-Bold.otf</string>
+		<string>Monckeberg-Light.otf</string>
+		<string>pincoyablackPROita.otf</string>
+		<string>pincoyablack.otf</string>
+		<string>RagazzaScript.otf</string>
+		<string>Versus-Black.otf</string>
+		<string>Dimensions_500I.otf</string>
+		<string>TriumpRgRock-05.otf</string>
+		<string>Sunset Hill.otf</string>
+		<string>D.I.Y.Time-Brush.ttf</string>
+	</array>
+	<key>UILaunchStoryboardName</key>
+	<string>LaunchScreen</string>
+	<key>UIMainStoryboardFile</key>
+	<string>Walkthrough</string>
+	<key>UIRequiredDeviceCapabilities</key>
+	<array>
+		<string>armv7</string>
+	</array>
+	<key>UIRequiresFullScreen</key>
+	<true/>
+	<key>UIStatusBarHidden</key>
+	<true/>
+	<key>UIStatusBarStyle</key>
+	<string>UIStatusBarStyleLightContent</string>
+	<key>UISupportedInterfaceOrientations</key>
+	<array>
+		<string>UIInterfaceOrientationPortrait</string>
+	</array>
+	<key>UISupportedInterfaceOrientations~ipad</key>
+	<array>
+		<string>UIInterfaceOrientationPortrait</string>
+		<string>UIInterfaceOrientationPortraitUpsideDown</string>
+		<string>UIInterfaceOrientationLandscapeLeft</string>
+		<string>UIInterfaceOrientationLandscapeRight</string>
+	</array>
+	<key>UIUserInterfaceStyle</key>
+	<string>Light</string>
+	<key>UIViewControllerBasedStatusBarAppearance</key>
+	<false/>
+</dict>
+</plist>

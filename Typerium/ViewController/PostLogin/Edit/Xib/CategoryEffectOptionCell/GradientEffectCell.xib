@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="17156" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_1" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="17125"/>
+        <capability name="Named colors" minToolsVersion="9.0"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="F37Ginger-Regular.ttf">
+            <string>F37Ginger-Regular</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <collectionViewCell opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" id="gTV-IL-0wX" customClass="GradientEffectCell" customModule="Typerium" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="414" height="76"/>
+            <autoresizingMask key="autoresizingMask"/>
+            <view key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center">
+                <rect key="frame" x="0.0" y="0.0" width="414" height="76"/>
+                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                <subviews>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="zcZ-K5-hkf">
+                        <rect key="frame" x="0.0" y="0.0" width="414" height="76"/>
+                        <subviews>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="direction" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="s0R-eE-Qy5">
+                                <rect key="frame" x="149" y="35" width="46.5" height="14"/>
+                                <fontDescription key="fontDescription" name="F37Ginger-Regular" family="F37Ginger-Regular" pointSize="12"/>
+                                <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <slider opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" value="0.5" minValue="0.0" maxValue="1" translatesAutoresizingMaskIntoConstraints="NO" id="ajO-gG-eKC">
+                                <rect key="frame" x="203.5" y="27" width="192.5" height="31"/>
+                                <color key="tintColor" name="BlueBackClr"/>
+                                <color key="maximumTrackTintColor" red="0.18823529410000001" green="0.1960784314" blue="0.22352941179999999" alpha="0.5" colorSpace="custom" customColorSpace="sRGB"/>
+                            </slider>
+                            <view clipsSubviews="YES" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="Usk-Za-02f">
+                                <rect key="frame" x="20" y="21" width="108" height="42"/>
+                                <subviews>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Dn7-KB-Kbx">
+                                        <rect key="frame" x="54" y="0.0" width="54" height="42"/>
+                                        <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                    </button>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="MQt-au-Oj4">
+                                        <rect key="frame" x="0.0" y="0.0" width="54" height="42"/>
+                                        <color key="backgroundColor" name="BlueBackClr"/>
+                                    </button>
+                                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="SliderThumbImage" translatesAutoresizingMaskIntoConstraints="NO" id="XUv-pt-cRX">
+                                        <rect key="frame" x="39" y="6" width="30" height="30"/>
+                                        <color key="backgroundColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        <constraints>
+                                            <constraint firstAttribute="width" constant="30" id="QYy-ia-Rfd"/>
+                                            <constraint firstAttribute="height" constant="30" id="l1i-u8-va5"/>
+                                        </constraints>
+                                        <userDefinedRuntimeAttributes>
+                                            <userDefinedRuntimeAttribute type="number" keyPath="borderWidth">
+                                                <real key="value" value="2"/>
+                                            </userDefinedRuntimeAttribute>
+                                            <userDefinedRuntimeAttribute type="color" keyPath="borderColor">
+                                                <color key="value" name="BlueBackClr"/>
+                                            </userDefinedRuntimeAttribute>
+                                        </userDefinedRuntimeAttributes>
+                                    </imageView>
+                                </subviews>
+                                <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <constraints>
+                                    <constraint firstItem="Dn7-KB-Kbx" firstAttribute="top" secondItem="Usk-Za-02f" secondAttribute="top" id="09P-e3-bke"/>
+                                    <constraint firstItem="XUv-pt-cRX" firstAttribute="centerY" secondItem="Usk-Za-02f" secondAttribute="centerY" id="1iH-8Y-vAQ"/>
+                                    <constraint firstAttribute="trailing" secondItem="Dn7-KB-Kbx" secondAttribute="trailing" id="73B-q8-agY"/>
+                                    <constraint firstItem="XUv-pt-cRX" firstAttribute="centerX" secondItem="Usk-Za-02f" secondAttribute="centerX" id="Dyv-zp-wfk"/>
+                                    <constraint firstAttribute="height" constant="42" id="Hx1-7g-Igz"/>
+                                    <constraint firstAttribute="bottom" secondItem="Dn7-KB-Kbx" secondAttribute="bottom" id="IOV-4U-7lL"/>
+                                    <constraint firstItem="Dn7-KB-Kbx" firstAttribute="leading" secondItem="MQt-au-Oj4" secondAttribute="trailing" id="PAm-hX-VLv"/>
+                                    <constraint firstAttribute="width" constant="108" id="PEX-eg-73P"/>
+                                    <constraint firstItem="MQt-au-Oj4" firstAttribute="top" secondItem="Usk-Za-02f" secondAttribute="top" id="o8D-JP-73w"/>
+                                    <constraint firstItem="MQt-au-Oj4" firstAttribute="leading" secondItem="Usk-Za-02f" secondAttribute="leading" id="v73-Xv-5fJ"/>
+                                    <constraint firstAttribute="bottom" secondItem="MQt-au-Oj4" secondAttribute="bottom" id="ywj-65-dwJ"/>
+                                    <constraint firstItem="MQt-au-Oj4" firstAttribute="width" secondItem="Dn7-KB-Kbx" secondAttribute="width" id="zd7-uX-IPJ"/>
+                                </constraints>
+                                <userDefinedRuntimeAttributes>
+                                    <userDefinedRuntimeAttribute type="number" keyPath="cornerRadius">
+                                        <real key="value" value="4"/>
+                                    </userDefinedRuntimeAttribute>
+                                </userDefinedRuntimeAttributes>
+                            </view>
+                        </subviews>
+                        <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <constraints>
+                            <constraint firstItem="ajO-gG-eKC" firstAttribute="centerY" secondItem="s0R-eE-Qy5" secondAttribute="centerY" id="25i-H1-wKA"/>
+                            <constraint firstAttribute="trailing" secondItem="ajO-gG-eKC" secondAttribute="trailing" constant="20" id="BzP-AE-Lyk"/>
+                            <constraint firstItem="s0R-eE-Qy5" firstAttribute="leading" secondItem="Usk-Za-02f" secondAttribute="trailing" constant="21" id="EX3-Td-gkh"/>
+                            <constraint firstItem="Usk-Za-02f" firstAttribute="leading" secondItem="zcZ-K5-hkf" secondAttribute="leading" constant="20" id="LF0-3a-Brk"/>
+                            <constraint firstItem="Usk-Za-02f" firstAttribute="top" secondItem="zcZ-K5-hkf" secondAttribute="top" constant="21" id="eOr-sz-foD"/>
+                            <constraint firstItem="ajO-gG-eKC" firstAttribute="leading" secondItem="s0R-eE-Qy5" secondAttribute="trailing" constant="10" id="qs6-FQ-gZ0"/>
+                            <constraint firstItem="s0R-eE-Qy5" firstAttribute="centerY" secondItem="Usk-Za-02f" secondAttribute="centerY" id="tM0-s0-j4n"/>
+                        </constraints>
+                    </view>
+                </subviews>
+            </view>
+            <viewLayoutGuide key="safeArea" id="ZTg-uK-7eu"/>
+            <constraints>
+                <constraint firstItem="zcZ-K5-hkf" firstAttribute="leading" secondItem="gTV-IL-0wX" secondAttribute="leading" id="Ddk-RX-z7f"/>
+                <constraint firstItem="zcZ-K5-hkf" firstAttribute="top" secondItem="gTV-IL-0wX" secondAttribute="top" id="OAC-BF-Nzb"/>
+                <constraint firstAttribute="bottom" secondItem="zcZ-K5-hkf" secondAttribute="bottom" id="REj-XA-HCh"/>
+                <constraint firstAttribute="trailing" secondItem="zcZ-K5-hkf" secondAttribute="trailing" id="xMO-Az-TGY"/>
+            </constraints>
+            <size key="customSize" width="414" height="76"/>
+            <connections>
+                <outlet property="directionLabel" destination="s0R-eE-Qy5" id="ai5-mx-9bg"/>
+                <outlet property="endColorBtn" destination="Dn7-KB-Kbx" id="Udi-4B-Ixn"/>
+                <outlet property="selectedColorView" destination="Usk-Za-02f" id="Zdm-mw-DEE"/>
+                <outlet property="slider" destination="ajO-gG-eKC" id="yEL-sA-yAd"/>
+                <outlet property="startColorBtn" destination="MQt-au-Oj4" id="yHm-8q-coQ"/>
+            </connections>
+            <point key="canvasLocation" x="137.68115942028987" y="108.48214285714285"/>
+        </collectionViewCell>
+    </objects>
+    <resources>
+        <image name="SliderThumbImage" width="20" height="20"/>
+        <namedColor name="BlueBackClr">
+            <color red="0.17254901960784313" green="0.99607843137254903" blue="0.98039215686274506" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+    </resources>
+</document>

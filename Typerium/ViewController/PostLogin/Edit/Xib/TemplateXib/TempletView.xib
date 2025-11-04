@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="16096" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_1" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="16087"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="F37Ginger-BoldItalic.ttf">
+            <string>F37Ginger-BoldItalic</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view contentMode="scaleToFill" id="iN0-l3-epB" customClass="TempletView" customModule="Typerium" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="260" height="95"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="Line" translatesAutoresizingMaskIntoConstraints="NO" id="KDN-hL-53U">
+                    <rect key="frame" x="0.0" y="0.0" width="260" height="25"/>
+                    <color key="tintColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                    <constraints>
+                        <constraint firstAttribute="height" constant="25" id="uUH-LE-vhS"/>
+                    </constraints>
+                </imageView>
+                <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="Line" translatesAutoresizingMaskIntoConstraints="NO" id="Ug5-AV-qKq">
+                    <rect key="frame" x="0.0" y="70" width="260" height="25"/>
+                    <color key="tintColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                    <constraints>
+                        <constraint firstAttribute="height" constant="25" id="oTh-vP-IED"/>
+                    </constraints>
+                </imageView>
+                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Text To Edit" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="WLz-L1-Amm">
+                    <rect key="frame" x="0.0" y="33" width="260" height="29"/>
+                    <fontDescription key="fontDescription" name="F37Ginger-BoldItalic" family="F37Ginger-BoldItalic" pointSize="22"/>
+                    <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                    <nil key="highlightedColor"/>
+                </label>
+            </subviews>
+            <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+            <constraints>
+                <constraint firstItem="Ug5-AV-qKq" firstAttribute="top" secondItem="WLz-L1-Amm" secondAttribute="bottom" constant="8" id="CqQ-Id-zkl"/>
+                <constraint firstItem="KDN-hL-53U" firstAttribute="leading" secondItem="vUN-kp-3ea" secondAttribute="leading" id="KS2-3Y-eWc"/>
+                <constraint firstItem="WLz-L1-Amm" firstAttribute="top" secondItem="KDN-hL-53U" secondAttribute="bottom" constant="8" id="Qlf-Od-hr6"/>
+                <constraint firstItem="WLz-L1-Amm" firstAttribute="leading" secondItem="vUN-kp-3ea" secondAttribute="leading" id="Tuk-TZ-3mx"/>
+                <constraint firstItem="vUN-kp-3ea" firstAttribute="trailing" secondItem="KDN-hL-53U" secondAttribute="trailing" id="aZp-2v-lI4"/>
+                <constraint firstItem="vUN-kp-3ea" firstAttribute="trailing" secondItem="WLz-L1-Amm" secondAttribute="trailing" id="gPC-iE-YPN"/>
+                <constraint firstItem="KDN-hL-53U" firstAttribute="top" secondItem="iN0-l3-epB" secondAttribute="top" id="k5n-CL-atl"/>
+                <constraint firstItem="Ug5-AV-qKq" firstAttribute="leading" secondItem="vUN-kp-3ea" secondAttribute="leading" id="q0I-mD-cOV"/>
+                <constraint firstAttribute="trailing" secondItem="Ug5-AV-qKq" secondAttribute="trailing" id="qjT-0z-WrC"/>
+                <constraint firstItem="vUN-kp-3ea" firstAttribute="bottom" secondItem="Ug5-AV-qKq" secondAttribute="bottom" id="vb4-DB-gVY"/>
+            </constraints>
+            <freeformSimulatedSizeMetrics key="simulatedDestinationMetrics"/>
+            <viewLayoutGuide key="safeArea" id="vUN-kp-3ea"/>
+            <connections>
+                <outlet property="lowerImage" destination="Ug5-AV-qKq" id="Mx2-i5-MUy"/>
+                <outlet property="titleLbl" destination="WLz-L1-Amm" id="uwP-J7-2No"/>
+                <outlet property="upperImage" destination="KDN-hL-53U" id="GR1-q0-C6W"/>
+            </connections>
+            <point key="canvasLocation" x="26.086956521739133" y="392.74553571428572"/>
+        </view>
+    </objects>
+    <resources>
+        <image name="Line" width="480" height="240"/>
+    </resources>
+</document>

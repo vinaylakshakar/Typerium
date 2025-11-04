@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="17506" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_1" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="17505"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="F37Ginger-Light.ttf">
+            <string>F37Ginger-Light</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <collectionViewCell opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" id="gTV-IL-0wX" customClass="WalkthroughFirstCell" customModule="Typerium" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="367" height="404"/>
+            <autoresizingMask key="autoresizingMask"/>
+            <view key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center">
+                <rect key="frame" x="0.0" y="0.0" width="367" height="404"/>
+                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                <subviews>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="yv5-P3-HmP">
+                        <rect key="frame" x="0.0" y="0.0" width="367" height="404"/>
+                        <subviews>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="typeriumLogo" translatesAutoresizingMaskIntoConstraints="NO" id="qcE-3c-ZGc">
+                                <rect key="frame" x="107" y="145" width="153" height="130.5"/>
+                            </imageView>
+                            <label hidden="YES" opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Lorem ipsum dolor sit amet" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="OS1-AO-Uv6">
+                                <rect key="frame" x="70" y="325.5" width="227" height="58"/>
+                                <fontDescription key="fontDescription" name="F37Ginger-Light" family="F37 Ginger" pointSize="24"/>
+                                <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <constraints>
+                            <constraint firstItem="qcE-3c-ZGc" firstAttribute="top" secondItem="yv5-P3-HmP" secondAttribute="top" constant="145" id="9Bb-3B-UIo"/>
+                            <constraint firstAttribute="trailing" secondItem="OS1-AO-Uv6" secondAttribute="trailing" constant="70" id="D7I-ND-kk2"/>
+                            <constraint firstItem="OS1-AO-Uv6" firstAttribute="top" secondItem="qcE-3c-ZGc" secondAttribute="bottom" constant="50" id="R56-zT-u44"/>
+                            <constraint firstItem="OS1-AO-Uv6" firstAttribute="centerX" secondItem="yv5-P3-HmP" secondAttribute="centerX" id="Z10-2Y-OAi"/>
+                            <constraint firstItem="OS1-AO-Uv6" firstAttribute="leading" secondItem="yv5-P3-HmP" secondAttribute="leading" constant="70" id="cLA-gW-n1U"/>
+                            <constraint firstItem="qcE-3c-ZGc" firstAttribute="centerX" secondItem="yv5-P3-HmP" secondAttribute="centerX" id="qkh-M2-dDO"/>
+                        </constraints>
+                    </view>
+                </subviews>
+            </view>
+            <viewLayoutGuide key="safeArea" id="ZTg-uK-7eu"/>
+            <constraints>
+                <constraint firstAttribute="trailing" secondItem="yv5-P3-HmP" secondAttribute="trailing" id="2UB-Ud-NyD"/>
+                <constraint firstItem="yv5-P3-HmP" firstAttribute="top" secondItem="gTV-IL-0wX" secondAttribute="top" id="Mbp-CR-d8U"/>
+                <constraint firstAttribute="bottom" secondItem="yv5-P3-HmP" secondAttribute="bottom" id="Rz2-Np-EzO"/>
+                <constraint firstItem="yv5-P3-HmP" firstAttribute="leading" secondItem="gTV-IL-0wX" secondAttribute="leading" id="ac5-b1-wFL"/>
+            </constraints>
+            <size key="customSize" width="367" height="404"/>
+            <connections>
+                <outlet property="lblTitle" destination="OS1-AO-Uv6" id="GoE-59-Tfk"/>
+            </connections>
+            <point key="canvasLocation" x="229.71014492753625" y="230.35714285714283"/>
+        </collectionViewCell>
+    </objects>
+    <resources>
+        <image name="typeriumLogo" width="153" height="130.5"/>
+    </resources>
+</document>
